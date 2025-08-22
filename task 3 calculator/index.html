@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cool Graphics Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orbs" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="wrap">
+    <div class="calc" role="application" aria-label="Cool graphics calculator">
+      <div class="topbar">
+        <div>
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div style="font-size:14px; letter-spacing:0.3px; color:var(--muted)">Calculator</div>
+      </div>
+
+      <div class="display">
+        <div id="history" class="history" aria-live="polite"></div>
+        <div id="result" class="result" aria-live="polite">0</div>
+      </div>
+
+      <div class="keys">
+  <button class="key ac" data-action="ac" aria-label="All Clear">AC</button>
+  <button class="key" data-action="percent" aria-label="Percent">%</button>
+  <button class="key op" data-value="/" aria-label="Divide">÷</button>
+  <button class="key op" data-value="*" aria-label="Multiply">×</button>
+
+  <button class="key" data-value="7">7</button>
+  <button class="key" data-value="8">8</button>
+  <button class="key" data-value="9">9</button>
+  <button class="key op" data-value="-" aria-label="Minus">−</button>
+
+  <button class="key" data-value="4">4</button>
+  <button class="key" data-value="5">5</button>
+  <button class="key" data-value="6">6</button>
+  <button class="key op" data-value="+" aria-label="Plus">+</button>
+
+  <button class="key" data-value="1">1</button>
+  <button class="key" data-value="2">2</button>
+  <button class="key" data-value="3">3</button>
+  <button class="key" data-value=".">.</button>
+    <button class="key backspace" data-action="backspace" aria-label="Backspace">←</button>
+
+  <button class="key eq" data-action="eq" aria-label="Equals">=</button>
+  <button class="key" data-value="0">0</button>
+  
+</div>
+
+      <div class="footer">
+        <span class="kbhint">Keyboard: 0–9, + − × ÷, Enter =, Backspace, Esc = AC</span>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
